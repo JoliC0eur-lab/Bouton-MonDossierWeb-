@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>MonDossierWeb</title>
+
+<!-- Font Awesome (icônes) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+.btn-mondossier{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+
+    padding:14px 30px;
+    border-radius:999px; /* ovale */
+    text-decoration:none;
+
+    background:linear-gradient(145deg, #123a63, #0b2c4a);
+    color:#ffffff;
+    font-family:'Nunito', sans-serif;
+    font-size:16px;
+    font-weight:600;
+    letter-spacing:0.3px;
+
+    box-shadow:
+        0 6px 0 #081f33,
+        0 12px 22px rgba(0,0,0,0.25);
+
+    transition: all 0.15s ease;
+}
+
+/* Icône */
+.btn-mondossier i{
+    font-size:18px;
+}
+
+/* Hover */
+.btn-mondossier:hover{
+    transform: translateY(-2px);
+    box-shadow:
+        0 8px 0 #081f33,
+        0 16px 26px rgba(0,0,0,0.3);
+}
+
+/* Pression 3D */
+.btn-mondossier:active{
+    transform: translateY(4px);
+    box-shadow:
+        0 2px 0 #081f33,
+        0 6px 12px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<a
+  href="https://mondossierweb.univ-cotedazur.fr/#!etatCivilView"
+  class="btn-mondossier"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+    <i class="fa-regular fa-id-card"></i>
+    MonDossierWeb
+</a>
+
+</body>
+</html>
